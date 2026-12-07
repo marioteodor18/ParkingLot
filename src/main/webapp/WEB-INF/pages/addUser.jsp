@@ -1,3 +1,7 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ taglib prefix="t" tagdir="/WEB-INF/tags" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+
 <t:pageTemplate pageTitle="Add User">
     <h1>Add User</h1>
     <form class="needs-validation" novalidate method="POST" action="${pageContext.request.contextPath}/AddUser">
