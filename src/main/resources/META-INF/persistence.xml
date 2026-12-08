@@ -8,6 +8,8 @@
 
         <class>com.parkinglot.parkinglot.entities.User</class>
         <class>com.parkinglot.parkinglot.entities.Car</class>
+        <class>com.parkinglot.parkinglot.entities.UserGroup</class>
+        <class>com.parkinglot.parkinglot.entities.CarPhoto</class>
 
         <properties>
             <property name="eclipselink.ddl-generation" value="create-or-extend-tables"/>
