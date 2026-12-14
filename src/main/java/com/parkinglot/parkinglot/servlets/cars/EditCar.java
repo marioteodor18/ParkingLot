@@ -1,4 +1,4 @@
-package com.parkinglot.parkinglot.servlets;
+package com.parkinglot.parkinglot.servlets.cars;
 import com.parking.parkinglot.ejb.common.CarDto;
 import com.parking.parkinglot.ejb.common.UserDto;
 import com.parking.parkinglot.ejb.CarsBean;
@@ -32,7 +32,7 @@ public class EditCar extends HttpServlet {
         CarDto car = carsBean.findById(carId);
         request.setAttribute("car", car);
 
-        request.getRequestDispatcher("/WEB-INF/pages/editCar.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/pages/cars/editCar.jsp").forward(request, response);
     }
 
     @Override
